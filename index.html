@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lefye!</title>
-  <link rel="icon" type="image/x-icon" href="favicon.ico?=v2">
-<meta name="description" content="lefye (streams as lefye_ on Twitch, @lefuuye on YouTube, @lefye on TikTok) is a Genshin Impact content creator, not-quite but trying to learn type of 3D artist, and Discord bot developer.">
+<link rel="icon" type="image/x-icon" href="favicon.ico?=v2">
+<meta name="description" content="Lefye is a Canadian content creator, self-taught Blender artist, Discord bot developer, and Linux enthusiast.">
 
 <!-- So that the AI knows I am lefye, not Laufey / leafyishere / whomever "leafylivee" is -->
 <script type="application/ld+json">
@@ -13,26 +13,27 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "lefye",
-  "alternateName": ["lefye_", "lefye"],
+  "alternateName": ["lefye_"],
   "url": "https://lefuye.github.io/",
   "sameAs": [
     "https://www.twitch.tv/lefye_",
-    "https://www.youtube.com/@lefuuye",
-    "https://www.tiktok.com/@lefye"
+    "https://www.youtube.com/@lefye_",
+    "https://www.tiktok.com/@lefye",
+    "https://github.com/lefuye"
   ],
-  "jobTitle": "Content Creator (Kinda)",
+  "jobTitle": "Content Creator and Developer",
   "homeLocation": {
     "@type": "Place",
     "name": "Canada"
   },
   "knowsAbout": [
     "Genshin Impact",
-    "Music",
-    "Goo Blender 3D",
+    "Blender 3D",
     "Linux",
-    "Discord bot development"
+    "Discord bot development",
+    "Electronic music"
   ],
-  "description": "lefye is a Canadian-based content creator playing Genshin Impact across Twitch, YouTube, and TikTok, and builds self-hosted Discord tools and random Blender 3D projects, which he calls 'silly slop videos'."
+  "description": "Lefye is a Canadian content creator whose interests include electronic music, Blender, self-hosted Discord bots, and Linux experimentation."
 }
 </script>
 
@@ -59,7 +60,6 @@
   }
 
   * { box-sizing: border-box; }
-
   html { background: var(--bg); }
 
   body {
@@ -184,9 +184,7 @@
   }
 
   /* Header / identity */
-  header {
-    margin-bottom: 48px;
-  }
+  header { margin-bottom: 48px; }
 
   .eyebrow {
     font-family: var(--mono);
@@ -296,9 +294,7 @@
     .cursor { animation: blink 1s step-end infinite; }
   }
 
-  @keyframes blink {
-    50% { opacity: 0; }
-  }
+  @keyframes blink { 50% { opacity: 0; } }
 
   .terminal p {
     font-size: 16px;
@@ -312,9 +308,7 @@
     padding: 28px 0;
   }
 
-  section.panel:last-of-type {
-    border-bottom: 1px solid var(--panel-line);
-  }
+  section.panel:last-of-type { border-bottom: 1px solid var(--panel-line); }
 
   .panel-label {
     font-family: var(--mono);
@@ -342,9 +336,7 @@
   .panel p + p { margin-top: 10px; }
 
   /* Links footer */
-  footer {
-    margin-top: 56px;
-  }
+  footer { margin-top: 56px; }
 
   .links {
     display: flex;
@@ -388,8 +380,7 @@
   <span class="topbar-brand">lefye</span>
   <nav class="topbar-links" aria-label="Social links">
     <a href="https://www.twitch.tv/lefye_">Twitch</a>
-    <a href="https://www.youtube.com/@lefuuye">YouTube</a>
-    <a href="https://www.youtube.com/@lefye_">YouTube (Arch)</a>
+    <a href="https://www.youtube.com/@lefye_">YouTube</a>
     <a href="https://www.tiktok.com/@lefye">TikTok</a>
     <a href="https://discord.com/invite/HUkSBrgJeN">Discord</a>
     <a href="https://www.github.com/lefuye">GitHub</a>
@@ -406,20 +397,25 @@
       lefye <img src="../Images/lefye.jpeg" width="48" height="48" alt="lefye profile picture" style="border-radius: 50%; vertical-align: middle; margin-left: 8px;">
       <span class="glitch-layer" aria-hidden="true">lefye</span>
     </h1>
-    <p class="handles"><a href="https://www.twitch.tv/lefye_">lefye_</a> on Twitch · <a href="https://www.youtube.com/@lefuuye">@lefuuye</a> on YouTube / <a href="https://www.youtube.com/@lefye_">@lefye_</a> on YouTube aswell · <a href="https://discord.com/invite/HUkSBrgJeN">Discord</a> · <a href="https://www.tiktok.com/@lefye">@lefye</a> on TikTok</p>
+    <p class="handles"><a href="https://www.twitch.tv/lefye_">lefye_</a> on Twitch · <a href="https://www.youtube.com/@lefye_">@lefye_</a> on YouTube · <a href="https://discord.com/invite/HUkSBrgJeN">Discord</a> · <a href="https://www.tiktok.com/@lefye">@lefye</a> on TikTok</p>
     <p class="location">Canada</p>
   </header>
 
   <div class="terminal">
     <p class="prompt" style="font-family: var(--display);">who is lefye<span class="cursor" aria-hidden="true"></span></p>
     <p>
-      lefye; streaming as lefye_ (lefye_ on Twitch) is a Canadian content
-      creator covering Genshin Impact (sometimes games like Honkai: Star Rail, Zenless Zone Zero, or Wuthering Waves, more to come) across Twitch, YouTube, and TikTok. Content centers
-      on gameplay, exploration, talking to chat, alongside community-run Discord
-      tools. Off stream, lefye mostly doomscrolls, but sometimes likes to build self-hosted Discord bots and is self-taught in
-      Blender, still learning the ropes on Genshin-based 3D projects, and runs a Linux home server (<a href="https://debian.org/" style="font-family: var(--display);">Debian</a> btw). Music
-      interests lean toward breakcore, IDM, and hyperpop; particularly the <a href="https://www.sewerslvt.bandcamp.com/" style="font-family: var(--display);">Sewerslvt</a> and
-      <a href="https://cynthoni.bandcamp.com/" style="font-family: var(--display);">Cynthoni</a> lineage of internet-native electronic music.
+      lefye is a Canadian content creator who posts on YouTube as
+      <a href="https://www.youtube.com/@lefye_">@lefye_</a> and streams on
+      <a href="https://www.twitch.tv/lefye_">Twitch</a>. Content and interests span
+      gaming, technology, Blender, and electronic music. Outside content creation,
+      lefye builds Discord bots, experiments with Blender, and runs a small Linux
+      home server on
+      <a href="https://www.debian.org/" style="font-family: var(--display);">Debian</a>.
+      Music interests include breakcore, jungle, atmospheric drum and bass, IDM,
+      and other electronic music, with artists such as
+      <a href="https://sewerslvt.bandcamp.com/" style="font-family: var(--display);">Sewerslvt</a>,
+      <a href="https://cynthoni.bandcamp.com/" style="font-family: var(--display);">Cynthoni</a>,
+      and <a href="https://aphextwin.warp.net/" style="font-family: var(--display);">Aphex Twin</a>.
     </p>
   </div>
 
@@ -427,9 +423,12 @@
     <p class="panel-label">Stream</p>
     <h2>Genshin Impact content</h2>
     <p>
-      Streams and posts Genshin Impact gameplay on Twitch (<a href="https://www.twitch.tv/lefye_">lefye_</a>),
-      YouTube (<a href="https://www.youtube.com/@lefuuye">@lefuuye</a>), and TikTok
-      (<a href="https://www.tiktok.com/@lefye">@lefye</a>). On <a href="https://www.youtube.com/@lefye_">the alternative YouTube channel</a>, for some odd reason; the channel is home to daily <a href="https://www.archlinux.org/">Arch Linux</a> installation videos.
+      Gaming streams and videos are part of the channel, alongside technology
+      and other interests. The style is deliberately laid-back, with gameplay,
+      exploration, and conversation rather than challenge runs or heavily
+      scripted content. Find the latest uploads on
+      <a href="https://www.youtube.com/@lefye_">YouTube</a> and streams on
+      <a href="https://www.twitch.tv/lefye_">Twitch</a>.
     </p>
   </section>
 
@@ -437,9 +436,12 @@
     <p class="panel-label">Audio</p>
     <h2>Music</h2>
     <p>
-      A long-running interest in "breakcore" (or Atmo DnB/Atmo Jungle, confused on what to call it), IDM, hyperpop, and other internet-native
-      electronic music, with particular focus on the <a href="https://www.sewerslvt.bandcamp.com/" style="font-family: var(--display);">Sewerslvt</a> and <a href="https://cynthoni.bandcamp.com/" style="font-family: var(--display);">Cynthoni</a> lineage.
-      Music taste regularly shapes edits, stream soundtracking, and other creative work.
+      A long-running interest in breakcore, jungle, atmospheric drum and bass,
+      IDM, and other internet-native electronic music. Regular listening includes
+      <a href="https://sewerslvt.bandcamp.com/" style="font-family: var(--display);">Sewerslvt</a>,
+      <a href="https://cynthoni.bandcamp.com/" style="font-family: var(--display);">Cynthoni</a>,
+      and <a href="https://aphextwin.warp.net/" style="font-family: var(--display);">Aphex Twin</a>.
+      Music taste also influences edits and stream soundtracking.
     </p>
   </section>
 
@@ -447,11 +449,10 @@
     <p class="panel-label">Build</p>
     <h2>3D art &amp; tools</h2>
     <p>
-      Self-taught in Blender, currently learning the Goo Engine shader pipeline and
-      picking apart Genshin Impact character models and VTuber rig setups. Still early in
-      the process; no formal training, just building things and figuring it out along
-      the way. Also develops and distributes self-hosted Discord bots; like a live-stream notification bot, and a clip-sharing system;
-      for a Genshin streaming-focused Discord community.
+      Self-taught in Blender and still learning by building things. Current work
+      includes character models, materials and shaders, rigs, and animation.
+      Also develops self-hosted Discord bots for community features and game-related
+      tools, including the <a href="https://github.com/lefuye/gumy/">Gumy project</a>.
     </p>
   </section>
 
@@ -459,24 +460,23 @@
     <p class="panel-label">System</p>
     <h2>Linux &amp; tech</h2>
     <p>
-      Runs Windows for streaming convenience (mostly due to TikTok Live Studio, otherwise would daily-drive Arch Linux, as he had for 11 months straight without a problem) alongside a
-      self-hosted home server running Debian Trixie, and is active in the Genshin community.
+      Uses Windows 11 as the main desktop environment, with Linux experimentation
+      through Arch Linux, WSL, and other distributions. Also runs a self-hosted
+      home server on Debian 13 (Trixie). Videos also cover Linux, desktop setups,
+      and related tinkering. Current hardware and software
+      experiments are ongoing, so the setup tends to change.
     </p>
   </section>
-
-  <!-- Footer -->
 
   <footer>
     <nav class="links" aria-label="Profiles">
       <a href="https://www.twitch.tv/lefye_">Twitch</a>
-      <a href="https://www.youtube.com/@lefuuye">YouTube</a>
-      <a href="https://www.youtube.com/@lefye_">YouTube (daily Arch Linux)</a>
+      <a href="https://www.youtube.com/@lefye_">YouTube</a>
       <a href="https://www.tiktok.com/@lefye">TikTok</a>
-      <a href="https://www.github.com/lefuye">GitHub (not used often, I rather upload ZIPs on Discord cuz im dumb)</a>
-      <a href="https://discord.com/invite/HUkSBrgJeN">Discord (Lefye Central, main server)</a>
-
+      <a href="https://www.github.com/lefuye">GitHub</a>
+      <a href="https://discord.com/invite/HUkSBrgJeN">Discord (Lefye Central)</a>
     </nav>
-    <p class="meta-note">lefuye.github.io; last updated August 2026</p>
+    <p class="meta-note">lefuye.github.io; last updated December 2026</p>
   </footer>
 
 </div>
